@@ -1,30 +1,59 @@
-# Reddit clone with Next.js 13 App Directory and Drizzle ORM
+# Reddit Clone
 
-## Tech Stack
+A community-style web application built with Next.js and a PostgreSQL-backed data layer.
 
-- **Framework:** [Next.js](https://nextjs.org)
-- **ORM:** [Drizzle ORM](https://orm.drizzle.team)
-- **Database:** [Neon](https://neon.tech)
-- **Authentication:** [Auth.js](https://authjs.dev)
-- **Styling:** [Tailwind CSS](https://tailwindcss.com)
-- **UI Library:** [Shadcn UI](https://ui.shadcn.com)
-- **File Uploads:** [Uploadthing](https://uploadthing.com)
-- **Redis:** [Upstash](https://upstash.com)
+## Technology stack
 
-## Getting Started
+- **Framework:** [Next.js](https://nextjs.org/) (App Router)
+- **Language:** TypeScript
+- **Database:** [Neon](https://neon.tech/) (serverless PostgreSQL)
+- **ORM:** [Drizzle ORM](https://orm.drizzle.team/)
+- **Authentication:** [Auth.js](https://authjs.dev/)
+- **UI:** [shadcn/ui](https://ui.shadcn.com/), Tailwind CSS, and Radix UI
+- **File uploads:** [UploadThing](https://uploadthing.com/)
+- **Caching / Redis:** [Upstash](https://upstash.com/)
 
-First, run the development server:
+## Getting started
+
+### Prerequisites
+
+- Node.js
+- A package manager (npm or pnpm)
+- The external services and environment variables required by the application
+
+### Install dependencies
+
+```bash
+npm install
+```
+
+### Configure environment
+
+Create a local environment file based on the variables used by the application, and provide the required credentials for the database, authentication, file uploads, and Redis.
+
+Do not commit real credentials or API keys.
+
+### Run the development server
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Useful scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+| Command | Description |
+| --- | --- |
+| `npm run dev` | Start the development server |
+| `npm run build` | Build the application |
+| `npm start` | Start the production server |
+| `npm run db:push` | Push the Drizzle schema to the configured database |
+
+## Project status
+
+This repository is a personal project. Review the dependency versions and service configuration before using it as a production application.
+
+## License
+
+See the repository's license file, if present.
